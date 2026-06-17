@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- badge -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1E3A8A"/>
+  <!-- capitol dome -->
+  <path d="M32 12 C28 12 26 16 26 20 H38 C38 16 36 12 32 12 Z" fill="#DBEAFE"/>
+  <rect x="29" y="20" width="6" height="6" fill="#DBEAFE"/>
+  <!-- pediment -->
+  <path d="M18 32 L32 26 L46 32 Z" fill="#DBEAFE"/>
+  <!-- columns -->
+  <g fill="#DBEAFE">
+    <rect x="20" y="34" width="4" height="13"/>
+    <rect x="28" y="34" width="4" height="13"/>
+    <rect x="36" y="34" width="4" height="13"/>
+    <rect x="44" y="34" width="0" height="0"/>
+    <rect x="42" y="34" width="4" height="13"/>
+  </g>
+  <!-- base -->
+  <rect x="16" y="48" width="32" height="5" rx="1.5" fill="#DBEAFE"/>
+</svg>

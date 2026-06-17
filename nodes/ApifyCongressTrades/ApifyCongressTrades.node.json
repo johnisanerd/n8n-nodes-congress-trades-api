@@ -1,0 +1,34 @@
+{
+	"node": "n8n-nodes-congress-trades-api",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Data & Storage",
+		"Analytics",
+		"Finance"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.apify.com/platform/integrations/n8n"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://apify.com/johnvc/us-congress-financial-disclosures-and-stock-trading-data?fpr=9n7kx3"
+			}
+		]
+	},
+	"alias": [
+		"congress trades",
+		"congress stock trades",
+		"financial disclosures",
+		"congressional trading",
+		"insider trading",
+		"politician trades",
+		"stock trades",
+		"senate trades",
+		"house trades",
+		"apify"
+	]
+}
